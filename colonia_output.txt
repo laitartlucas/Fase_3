@@ -1,0 +1,74 @@
+======================================================
+  Simulacao 1 - Condicoes normais
+======================================================
+  > SUGESTAO: Armazenar 30 unidades excedentes. Reserva: 30
+
+  Analise energetica:
+  Geracao : 70 unidades
+  Consumo : 40 unidades
+  Reserva : 30 unidades
+  Situacao: SUGESTAO - Armazenar energia excedente
+  Status dos sistemas:
+    [ON ] suporte_vida     prioridade 1
+    [ON ] iluminacao       prioridade 2
+    [ON ] climatizacao     prioridade 3
+    [ON ] pesquisa         prioridade 4
+
+======================================================
+  Simulacao 2 - Energia baixa e consumo alto
+======================================================
+  > ALERTA CRITICO: Energia baixa e consumo alto -> ativar modo economia
+  > ACAO: Sistema 'pesquisa' desligado para economizar energia
+  > INFO: Deficit de 30 coberto pela reserva. Reserva restante: 0
+
+  Analise energetica:
+  Geracao : 40 unidades
+  Consumo : 70 unidades
+  Reserva : 0 unidades
+  Situacao: ALERTA - Consumo maior que geracao
+  Status dos sistemas:
+    [ON ] suporte_vida     prioridade 1
+    [ON ] iluminacao       prioridade 2
+    [ON ] climatizacao     prioridade 3
+    [OFF] pesquisa         prioridade 4
+
+======================================================
+  Simulacao 3 - Excedente de energia
+======================================================
+  > SUGESTAO: Armazenar 60 unidades excedentes. Reserva: 60
+
+  Analise energetica:
+  Geracao : 90 unidades
+  Consumo : 30 unidades
+  Reserva : 60 unidades
+  Situacao: SUGESTAO - Armazenar energia excedente
+  Status dos sistemas:
+    [ON ] suporte_vida     prioridade 1
+    [ON ] iluminacao       prioridade 2
+    [ON ] climatizacao     prioridade 3
+    [OFF] pesquisa         prioridade 4
+
+======================================================
+  Simulacao 4 - Suporte a vida desligado (critico)
+======================================================
+  > CRITICO: Suporte a vida desligado -> reativando imediatamente
+
+  Analise energetica:
+  Geracao : 60 unidades
+  Consumo : 50 unidades
+  Reserva : 60 unidades
+  Situacao: OK - Geracao maior que consumo
+  Status dos sistemas:
+    [ON ] suporte_vida     prioridade 1
+    [ON ] iluminacao       prioridade 2
+    [ON ] climatizacao     prioridade 3
+    [OFF] pesquisa         prioridade 4
+
+======================================================
+  Simulacao 5 - Previsao de energia eolica
+======================================================
+  Vento (km/h)  ->  Energia eolica prevista
+    Vento =  8  ->  20.05 unidades
+    Vento = 11  ->  27.57 unidades
+    Vento = 15  ->  37.59 unidades
+    Vento = 20  ->  50.12 unidades
